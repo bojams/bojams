@@ -1,28 +1,53 @@
 # Adi Nata
-**Web Developer — Laravel & Frontend**
+**Full-Stack Web Developer — Laravel & Modern Frontend**
 
-Halo, saya Adi. Saya fokus membuat aplikasi web yang fungsional, cepat, dan gampang dipakai—mulai dari sistem pengelolaan data bisnis, toko online, sampai dasbor admin.
+Halo, saya Adi. Saya fokus membangun aplikasi web yang fungsional, cepat, dan mudah digunakan—mulai dari sistem pengelolaan data bisnis, toko online, hingga dasbor admin. 
 
-Buat saya, aplikasi yang bagus bukan cuma soal kode di belakang layar, tapi juga bagaimana orang awam bisa memakainya dengan nyaman tanpa bingung.
+Buat saya, aplikasi yang baik bukan hanya soal kode yang rapi di belakang layar, tapi juga bagaimana pengguna awam bisa memakainya dengan nyaman tanpa bingung.
 
 ---
 
 ### Apa yang Biasa Saya Kerjakan
-* **Aplikasi Web & Sistem Manajemen:** Membangun sistem dari awal sesuai kebutuhan (seperti pencatatan operasional, kasir, atau inventaris).
-* **Dashboard Admin:** Membuat halaman kontrol yang rapi untuk memantau data dan laporan harian.
-* **Tampilan Web Responsif:** Memastikan website nyaman dibuka lewat laptop maupun layar HP.
+* **Pengembangan Aplikasi Web:** Membangun sistem web dari awal sesuai kebutuhan operasional atau bisnis.
+* **Dashboard & Sistem Manajemen:** Membuat halaman kontrol internal untuk memantau data, laporan, dan manajemen pengguna.
+* **Antarmuka Web Interaktif:** Mengembangkan tampilan website yang responsif dan nyaman diakses lewat komputer maupun ponsel.
 
 ---
 
-### Teknologi yang Dipakai
-* **Backend:** PHP, Laravel, Livewire, Filament
-* **Frontend:** JavaScript, React, Vue.js, Tailwind CSS
-* **Database & Lainnya:** MySQL, Git, REST API
+### Teknologi
+* **Utama:** PHP, Laravel, Vue.js, React
+* **Sedang Dieksplorasi:** Java, Lua
 
 ---
 
-### Kontak
-Kalau mau diskusi soal proyek web, tanya-tanya, atau sekadar kenalan, langsung hubungi saja lewat Discord:
+### Kontak & Kerja Sama
+Saat ini saya terbuka untuk **peluang kerja** maupun **proyek freelance**. Jika ingin berdiskusi, tanya-tanya soal proyek web, atau sekadar terhubung, silakan langsung hubungi saya lewat Discord:
 
-* **Discord:** `hideosyifa`
+* **Discord:** [hideosyifa](https://discord.com/users/hideosyifa) *(klik untuk langsung membuka profil)*
+* **GitHub:** [github.com/bojams](https://github.com/bojams)# Adi Nata
+**Full-Stack Web Developer — Laravel & Modern Frontend**
+
+Halo, saya Adi. Saya fokus membangun aplikasi web yang fungsional, cepat, dan mudah digunakan—mulai dari sistem pengelolaan data bisnis, toko online, hingga dasbor admin. 
+
+Buat saya, aplikasi yang baik bukan hanya soal kode yang rapi di belakang layar, tapi juga bagaimana pengguna awam bisa memakainya dengan nyaman tanpa bingung.
+
+---
+
+### Apa yang Biasa Saya Kerjakan
+* **Pengembangan Aplikasi Web:** Membangun sistem web dari awal sesuai kebutuhan operasional atau bisnis.
+* **Dashboard & Sistem Manajemen:** Membuat halaman kontrol internal untuk memantau data, laporan, dan manajemen pengguna.
+* **Antarmuka Web Interaktif:** Mengembangkan tampilan website yang responsif dan nyaman diakses lewat komputer maupun ponsel.
+
+---
+
+### Teknologi
+* **Utama:** PHP, Laravel, Vue.js, React
+* **Sedang Dieksplorasi:** Java, Lua
+
+---
+
+### Kontak & Kerja Sama
+Saat ini saya terbuka untuk **peluang kerja** maupun **proyek freelance**. Jika ingin berdiskusi, tanya-tanya soal proyek web, atau sekadar terhubung, silakan langsung hubungi saya lewat Discord:
+
+* **Discord:** [hideosyifa](https://discord.com/users/hideosyifa) *(klik untuk langsung membuka profil)*
 * **GitHub:** [github.com/bojams](https://github.com/bojams)
