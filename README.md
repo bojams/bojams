@@ -1,66 +1,49 @@
+# Adi Nata
+**Full-Stack Web Developer (Laravel & Modern Frontend)**
 
-<div align="center">
-
-# 👋 Hai, Saya **Adi Nata**
-
-**`🚀 Laravel Developer | 💻 Code Artisan | 🔥 Tech Enthusiast`**
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Selamat+datang+di+profile+saya!;Laravel+%7C+Tailwind+%7C+Livewire;Membangun+Digital+Empire+%F0%9F%9A%80" alt="Typing SVG" />
+Saya membangun aplikasi web yang cepat, aman, dan mudah digunakan—mulai dari sistem manajemen bisnis, toko online, hingga dasbor admin. Fokus utama saya adalah menerjemahkan kebutuhan bisnis menjadi produk digital yang rapi dan fungsional.
 
 ---
 
-### 🛠️ Tech Stack
+### Keahlian & Teknologi
+Teknologi utama yang saya gunakan sehari-hari untuk mengembangkan aplikasi:
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,php,react,vue,tailwind,css,js" />
+* **Backend & Database:** PHP, Laravel, Livewire, Filament
+* **Frontend:** React, Vue.js, Tailwind CSS, JavaScript
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=laravel,php,react,vue,tailwind,js,css" alt="Tech Stack" />
 </p>
 
 ---
 
-### 🌟 Yang Sedang Saya Bangun
+### Proyek yang Sedang Dikerjakan
 
-| Project | Status | Tech |
-|---------|--------|------|
-| 🛍️ **Laravel E-Commerce** | 🔜 Coming Soon  | Laravel 12 + Tailwind |
-| 🎨 **Personal Portfolio** | 📝 Planning | React + Tailwind |
-| 📊 **Admin Dashboard** | 🔜 Coming Soon | Laravel + Filament |
+| Nama Proyek | Deskripsi Singkat | Teknologi | Status |
+| :--- | :--- | :--- | :--- |
+| **Platform E-Commerce** | Sistem toko online lengkap dengan manajemen produk dan transaksi. | Laravel 12, Tailwind CSS | Dalam Pengembangan |
+| **Admin Dashboard** | Panel kontrol internal untuk memantau data dan operasional bisnis. | Laravel, Filament | Dalam Pengembangan |
+| **Website Portofolio** | Situs web pribadi untuk menampilkan studi kasus dan hasil karya. | React, Tailwind CSS | Tahap Perencanaan |
 
 ---
 
-### 📫 Mari Terhubung
+### Kontak & Kolaborasi
+Tertarik berdiskusi mengenai proyek web atau peluang kerja sama? Silakan hubungi saya melalui:
 
-<p align="center">
+<p align="left">
   <a href="mailto:adinata79177@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://wa.me/6282145627438">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
   <a href="https://github.com/bojams">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
 ---
 
-### 🐍 Snake Game
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </p>
-
----
-
-<div align="center">
-
-![Visitor Count](https://komarev.com/ghpvc/?username=xfpy&color=blue&style=for-the-badge&label=Profile+Views)
-
----
-
-⭐ **"From zero to hero, one commit at a time!"** ⭐
-
-**Let's build something amazing together!** 🚀
-
-</div>
-
-</div>
