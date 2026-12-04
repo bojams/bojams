@@ -23,8 +23,8 @@ Buat saya, aplikasi yang baik bukan hanya soal kode yang rapi di belakang layar,
 ### Kontak & Kerja Sama
 Saat ini saya terbuka untuk **peluang kerja** maupun **proyek freelance**. Jika ingin berdiskusi, tanya-tanya soal proyek web, atau sekadar terhubung, silakan langsung hubungi saya lewat Discord:
 
-* **Discord:** [hideosyifa](https://discord.com/users/hideosyifa) *(klik untuk langsung membuka profil)*
-* **GitHub:** [github.com/bojams](https://github.com/bojams)# Adi Nata
+* **Discord:** [hideosyifa](https://discord.com/users/hideosyifa)
+* **GitHub:** [github.com/bojams](https://github.com/bojams)
 **Full-Stack Web Developer — Laravel & Modern Frontend**
 
 Halo, saya Adi. Saya fokus membangun aplikasi web yang fungsional, cepat, dan mudah digunakan—mulai dari sistem pengelolaan data bisnis, toko online, hingga dasbor admin. 
@@ -49,5 +49,5 @@ Buat saya, aplikasi yang baik bukan hanya soal kode yang rapi di belakang layar,
 ### Kontak & Kerja Sama
 Saat ini saya terbuka untuk **peluang kerja** maupun **proyek freelance**. Jika ingin berdiskusi, tanya-tanya soal proyek web, atau sekadar terhubung, silakan langsung hubungi saya lewat Discord:
 
-* **Discord:** [hideosyifa](https://discord.com/users/hideosyifa) *(klik untuk langsung membuka profil)*
+* **Discord:** [hideosyifa](https://discord.com/users/hideosyifa) 
 * **GitHub:** [github.com/bojams](https://github.com/bojams)
