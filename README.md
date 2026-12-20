@@ -1,7 +1,7 @@
 # Adi Nata
 **Full-Stack Web Developer — Laravel & Modern Frontend**
 
-Halo, saya Adi. Saya fokus membangun aplikasi web yang fungsional, cepat, dan mudah digunakan—mulai dari sistem pengelolaan data bisnis, toko online, hingga dasbor admin. 
+Halo, saya Adi. Saya fokus membangun aplikasi web yang fungsional, cepat, dan mudah digunakan mulai dari sistem pengelolaan data bisnis, toko online, hingga dasbor admin. 
 
 Buat saya, aplikasi yang baik bukan hanya soal kode yang rapi di belakang layar, tapi juga bagaimana pengguna awam bisa memakainya dengan nyaman tanpa bingung.
 
